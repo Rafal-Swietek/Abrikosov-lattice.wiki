@@ -1,7 +1,3 @@
-## **Two-dimensional superconductor in uniform magnetic field - Analysis of Abrikosov lattice in type II superconductor**
-
-
-
 ### 1. Introduction
 
 **>   1.1. Abstract**
