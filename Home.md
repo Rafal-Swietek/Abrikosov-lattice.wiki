@@ -18,6 +18,10 @@ The fact is that the dynamics of vortices controls almost all of the magnetic pr
 The most important parameter in our theory would be a order parameter, which is proportional to the wave function of superconducting electrons (as BCS theory has also proven). As the electrons couple via many complex interactions in the superconductor, especially a repulsive Coulomb force, they do form a Bose condensate. The parameter is of course the normalised, complex function with the same phase for all particles in the condensate in equilibrium state, without current. The phase only changes if the symmetry for the condensate does change, clearly when the supercurrent is present.
 Thus, there exists a coherent phase for all of the electrons in the condensate.
 
+![1st](https://github.com/Rafal-Swietek/Abrikosov-lattice/blob/master/Pics%20for%20Wiki/1st%20eqn.png)
+
 As in all of physical states, we shall also consider a single particle excitation with a gap:
+
+![2nd](https://github.com/Rafal-Swietek/Abrikosov-lattice/blob/master/Pics%20for%20Wiki/2nd%20eqn.png)
 
 so all excitations have energies above |Δ|.
